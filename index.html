@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chanakya Kumar Hinge | Filmmaker</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1492724441997-5dc865305da7') center/cover no-repeat;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.9) 50%, rgba(0,0,0,0.6));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.name {
+  font-family: 'Playfair Display', serif;
+  font-size: 75px;
+  color: #e50914;
+}
+
+.role {
+  margin-top: 20px;
+  color: #ddd;
+  letter-spacing: 3px;
+}
+
+/* PROFILE */
+.profile-pic {
+  position: relative;
+  z-index: 2;
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #e50914;
+  box-shadow: 0 0 60px rgba(229, 9, 20, 0.7);
+}
+
+/* SECTION */
+section {
+  padding: 80px 60px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #e50914;
+  margin-bottom: 30px;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.4s;
+  border: 1px solid rgba(255,255,255,0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(229,9,20,0.4);
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #e50914;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* POSTER */
+.poster {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: 0.4s;
+}
+
+/* VIDEO PREVIEW */
+.video-preview {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.4s;
+  border-radius: 10px;
+}
+
+.card:hover .video-preview {
+  opacity: 1;
+}
+
+.card:hover .poster {
+  opacity: 0;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skills span {
+  background: rgba(229,9,20,0.2);
+  border: 1px solid #e50914;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+/* TIMELINE */
+.timeline {
+  position: relative;
+  margin-top: 40px;
+  padding-left: 30px;
+  border-left: 2px solid #e50914;
+}
+
+.timeline-item {
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 5px;
+  width: 15px;
+  height: 15px;
+  background: #e50914;
+  border-radius: 50%;
+}
+
+.timeline-item span {
+  color: #aaa;
+  font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #000;
+  color: #777;
+}
+</style>
+
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-content">
+    <div class="name">
+      CHANAKYA<br>KUMAR<br>HINGE
+    </div>
+    <div class="role">FILMMAKER | WRITER | DIRECTOR</div>
+  </div>
+
+  <img src="https://i.ibb.co/RkWZQCxg/Screenshot-2026-04-06-123943.png" class="profile-pic">
+</div>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am an aspiring filmmaker, writer, and director driven by a deep passion for storytelling and visual expression.
+    I independently create complete short films.
+
+    I have also started a small film community with like-minded individuals.
+
+    I am actively seeking opportunities in the film industry.
+  </p>
+</section>
+
+<section>
+  <h2>Films</h2>
+  <div class="projects">
+
+    <div class="card">
+      <img src="https://img.youtube.com/vi/H0WTV1KKONA/maxresdefault.jpg" class="poster">
+      <iframe class="video-preview" src="https://www.youtube.com/embed/H0WTV1KKONA?autoplay=1&mute=1&controls=0&loop=1&playlist=H0WTV1KKONA"></iframe>
+      <h3>The Dog</h3>
+      <p>Emotional storytelling short film.</p>
+      <a href="https://youtu.be/H0WTV1KKONA">Watch</a>
+    </div>
+
+    <div class="card">
+      <img src="https://img.youtube.com/vi/FMAD-MWAPHM/maxresdefault.jpg" class="poster">
+      <iframe class="video-preview" src="https://www.youtube.com/embed/FMAD-MWAPHM?autoplay=1&mute=1&controls=0&loop=1&playlist=FMAD-MWAPHM"></iframe>
+      <h3>AI Short Film</h3>
+      <p>Experimental AI concept film.</p>
+      <a href="https://youtu.be/FMAD-MWAPHM">Watch</a>
+    </div>
+
+    <div class="card">
+      <img src="https://img.youtube.com/vi/_PV2NG2MPUW/maxresdefault.jpg" class="poster">
+      <iframe class="video-preview" src="https://www.youtube.com/embed/_PV2NG2MPUW?autoplay=1&mute=1&controls=0&loop=1&playlist=_PV2NG2MPUW"></iframe>
+      <h3>Packet Theft</h3>
+      <p>Real-life inspired narrative.</p>
+      <a href="https://youtu.be/_PV2NG2MPUW">Watch</a>
+    </div>
+
+    <div class="card">
+      <img src="https://img.youtube.com/vi/YDWK2RXMBJK/maxresdefault.jpg" class="poster">
+      <iframe class="video-preview" src="https://www.youtube.com/embed/YDWK2RXMBJK?autoplay=1&mute=1&controls=0&loop=1&playlist=YDWK2RXMBJK"></iframe>
+      <h3>Say No to Drugs</h3>
+      <p>Social awareness film.</p>
+      <a href="https://youtu.be/YDWK2RXMBJK">Watch</a>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <img src="https://img.youtube.com/vi/Viqmbe_1SOU/maxresdefault.jpg" class="poster">
+    <iframe class="video-preview" src="https://www.youtube.com/embed/Viqmbe_1SOU?autoplay=1&mute=1&controls=0&loop=1&playlist=Viqmbe_1SOU"></iframe>
+    <h3>獨自的 - Alone</h3>
+    <p>Horror Short-Film.</p>
+    <a href="https://youtu.be/Viqmbe_1SOU">Watch</a>
+  </div>
+
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Script Writing</span>
+    <span>Direction</span>
+    <span>Cinematography</span>
+    <span>Storytelling</span>
+    <span>Video Editing</span>
+    <span>Content Creation and Writer</span>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>Independent Filmmaker</h3>
+      <span>Solo Projects</span>
+      <p>Created multiple short films independently.</p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>Content Creator – Trenovic Film Community</h3>
+      <span>College Film Group</span>
+      <p>Worked on creative film content.</p>
+    </div>
+
+    <div class="timeline-item">
+      <h3>Founder – Man Creation Movie Makers</h3>
+      <span>Film Community</span>
+      <p>Started a filmmaking community.</p>
+    </div>
+  </div>
+
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: hingechanakya7@gmail.com</p>
+  <p>YouTube: https://www.youtube.com/@mancreationmoviemakers</p>
+</section>
+
+<footer>
+  © 2026 Chanakya Kumar Hinge
+</footer>
+
+</body>
+</html>
